@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="ivArrow" type="id" />
+    <item name="btnViewBooks" type="id" />
+    <item name="btnViewDetail" type="id" />
+    <item name="tvAuthor" type="id" />
+    <item name="tvHogwartsExpress" type="id" />
+    <item name="tvDetailTitle" type="id" />
+    <item name="tvDate" type="id" />
+    <item name="tvDescription" type="id" />
+    <item name="rvOtherBooks" type="id" />
+    <item name="btnReadMore" type="id" />
+    <item name="btnAddToLibrary" type="id" />
+    <item name="toolbar" type="id" />
+</resources>
